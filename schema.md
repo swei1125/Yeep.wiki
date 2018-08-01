@@ -26,16 +26,25 @@
 |  updated_at  |  datetime |            not null            |
 * price presence: inclusion: {in: ['$', '$$', '$$$', '$$$$', '$$$$$']}
 
-## **categories**
+## **tags**
 
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
 |      id     |  integer  | not null, primary key |
-|     name    |   string  |        not null       |
+|     name    |   string  |   not null, indexed   |
+|  created_at |  datetime |        not null       |
+|  updated_at |  datetime |        not null       |
+
+## **taggings**
+
+| column name | data type |        details        |
+|:-----------:|:---------:|:---------------------:|
+|      id     |  integer  | not null, primary key |
+|    tag_id   |  integer  | not null, foreign key |
 | business_id |  integer  | not null, foreign key |
 |  created_at |  datetime |        not null       |
 |  updated_at |  datetime |        not null       |
-* index on [business_id, id], unique: true
+* index on [business_id, tag_id], unique: true
 
 ## **reviews**
 
