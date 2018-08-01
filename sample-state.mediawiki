@@ -58,16 +58,30 @@
           rating: 3
         }
       },
-      categories: {
+      tags: {
         1: {
           id: 1,
-          name: "Boba milk tea",
-          business_id: 3
+          name: "ramen"
         },
         2: {
           id: 2,
-          name: "ramen",
-          business_id: 1
+          name: "boba"
+        },
+        3: {
+          id: 3,
+          name: "BBQ"
+        }
+      },
+      taggings: {
+        1: {
+          id: 1,
+          tag_id: 2,
+          business_id: 3,
+        },
+        2: {
+          id: 2,
+          tag_id: 3,
+          business_id: 6,
         }
       }
     },
