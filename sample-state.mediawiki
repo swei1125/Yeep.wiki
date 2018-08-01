@@ -1,0 +1,80 @@
+# Sample State
+
+  {
+    entities: {
+      users: {
+        10: {
+          id: 10,
+          email: "user1@email.com",
+          first_name: "Natasha",
+          last_name: "Wei"
+        },
+        15: {
+          id: 15,
+          email: "user2@email.com",
+          first_name: "Joseph",
+          last_name: "Cheng"
+        },
+        31: {
+          id: 31,
+          email: "user3@email.com",
+          first_name: "Cindy",
+          last_name: "Cheng"
+        }
+      },
+      businesses: {
+        1: {
+          id: 1,
+          name: "Best Ramen",
+          price: "$$",
+          location: "123 street, SF"
+        },
+        2: {
+          id: 2,
+          name: "Best BBQ",
+          price: "$$$",
+          location: "213 street, SF"
+        },
+        3: {
+          id: 3,
+          name: "Best Boba",
+          price: "$",
+          location: "321 street, SF"
+        }
+      },
+      reviews: {
+        1: {
+          id: 1,
+          user_id: 21,
+          business_id: 3,
+          body: "Nice place",
+          rating: 4
+        },
+        2: {
+          id: 2,
+          user_id: 10,
+          business_id: 3,
+          body: "Nice food",
+          rating: 3
+        }
+      },
+      categories: {
+        1: {
+          id: 1,
+          name: "Boba milk tea",
+          business_id: 3
+        },
+        2: {
+          id: 2,
+          name: "ramen",
+          business_id: 1
+        }
+      }
+    },
+    errors: {
+      signUp: ["Email cannot be blank"],
+      login: ["Incorrect username/password combination"],
+      reviewForm: ["Review Body cannot be blank"]
+    },
+    session: { currentUserId: 15 }
+  }
