@@ -69,7 +69,7 @@
 |    `rating`   |  integer  |            not null            |
 |  `created_at` |  datetime |            not null            |
 |  `updated_at` |  datetime |            not null            |
-* rating presence: inclusion: {in: [1, 2, 3, 4, 5]}
+* rating `presence: inclusion: {in: [1, 2, 3, 4, 5]}`
 * index on `user_id`
 * index on `business_id`
 * `user_id` references `users`
