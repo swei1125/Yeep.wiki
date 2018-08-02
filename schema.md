@@ -38,21 +38,21 @@
 
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
-|      id     |  integer  | not null, primary key |
-|     name    |   string  |   not null, indexed   |
-|  created_at |  datetime |        not null       |
-|  updated_at |  datetime |        not null       |
+|      `id`     |  integer  | not null, primary key |
+|     `name`    |   string  |   not null, indexed   |
+|  `created_at` |  datetime |        not null       |
+|  `updated_at` |  datetime |        not null       |
 * index on `name, unique: true`
 
 ## **`taggings`**
 
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
-|      id     |  integer  | not null, primary key |
-|    tag_id   |  integer  | not null, foreign key |
-| business_id |  integer  | not null, foreign key, indexed |
-|  created_at |  datetime |        not null       |
-|  updated_at |  datetime |        not null       |
+|      `id`     |  integer  | not null, primary key |
+|    `tag_id`   |  integer  | not null, foreign key |
+| `business_id` |  integer  | not null, foreign key, indexed |
+|  `created_at` |  datetime |        not null       |
+|  `updated_at` |  datetime |        not null       |
 * index on `[business_id, tag_id], unique: true`
 * index on `business_id`
 * `tag_id` references `tags`
@@ -62,13 +62,13 @@
 
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
-|      id     |  integer  |      not null, primary key     |
-|   user_id   |  integer  | not null, foreign key, indexed |
-| business_id |  integer  | not null, foreign key, indexed |
-|     body    |    text   |            not null            |
-|    rating   |  integer  |            not null            |
-|  created_at |  datetime |            not null            |
-|  updated_at |  datetime |            not null            |
+|      `id`     |  integer  |      not null, primary key     |
+|   `user_id`   |  integer  | not null, foreign key, indexed |
+| `business_id` |  integer  | not null, foreign key, indexed |
+|     `body`    |    text   |            not null            |
+|    `rating`   |  integer  |            not null            |
+|  `created_at` |  datetime |            not null            |
+|  `updated_at` |  datetime |            not null            |
 * rating presence: inclusion: {in: [1, 2, 3, 4, 5]}
 * index on `user_id`
 * index on `business_id`
