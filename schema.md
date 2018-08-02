@@ -1,5 +1,5 @@
 # Database Schema
-## **users**
+## **`users`**
 
 |   column name   | data type |          details          |
 |:---------------:|:---------:|:-------------------------:|
@@ -11,22 +11,30 @@
 | password_digest |   string  |          not null         |
 |    created_at   |  datetime |          not null         |
 |    updated_at   |  datetime |          not null         |
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
-## **businesses**
+
+## **`businesses`**
 
 |  column name | data type |             details            |
 |:------------:|:---------:|:------------------------------:|
 |      id      |  integer  |      not null, primary key     |
-|     name     |   string  |            not null            |
+|     name     |   string  |       not null, indexed        |
 |     price    |   string  |            not null            |
-|   location   |   string  |            not null            |
+|   address    |   string  |            not null            |
+|   city       |   string  |            not null            |
+|   latitude   |   string  |            not null            |
+|   longitude  |   string  |            not null            |
 | phone_number |  integer  |            not null            |
 |    user_id   |  integer  | not null, foreign key, indexed |
 |  created_at  |  datetime |            not null            |
 |  updated_at  |  datetime |            not null            |
-* price presence: inclusion: {in: ['$', '$$', '$$$', '$$$$', '$$$$$']}
+* price `presence: inclusion: {in: ['$', '$$', '$$$', '$$$$', '$$$$$']}`
+* index on `name`
+* `user_id` references `users`
 
-## **tags**
+## **`tags`**
 
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
@@ -34,8 +42,9 @@
 |     name    |   string  |   not null, indexed   |
 |  created_at |  datetime |        not null       |
 |  updated_at |  datetime |        not null       |
+* index on `name, unique: true`
 
-## **taggings**
+## **`taggings`**
 
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
@@ -45,8 +54,10 @@
 |  created_at |  datetime |        not null       |
 |  updated_at |  datetime |        not null       |
 * index on [business_id, tag_id], unique: true
+* `tag_id` references `tags`
+* `business_id` references `businesses`
 
-## **reviews**
+## **`reviews`**
 
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
@@ -58,3 +69,7 @@
 |  created_at |  datetime |            not null            |
 |  updated_at |  datetime |            not null            |
 * rating presence: inclusion: {in: [1, 2, 3, 4, 5]}
+* index on `user_id`
+* index on `business_id`
+* `user_id` references `users`
+* `business_id` references `businesses`
