@@ -8,3 +8,17 @@ Components are organized as follows:
      * `FootNote`
 
 Main components:
+* `/`
+   * `Home`
+* `/login`
+   * `SessionForm`
+* `/signup`
+   * `SessionForm`
+* `/search`
+   * `BusinessIndex`
+      * `BusinessIndexItem`
+* `/business/new`
+   * `BusinessForm`
+* `/business/:businessId`
+   * `BusinessShow`
+* 
