@@ -9,23 +9,23 @@ Components are organized as follows:
 
 Main components:
 * `/`
-   * `Home`
+     * `Home`
 * `/login`
-   * `SessionForm`
+     * `SessionForm`
 * `/signup`
-   * `SessionForm`
+     * `SessionForm`
 * `/search`
-   * `BizIndex`
-      * `BizIndexItem`
+     * `BizIndex`
+        * `BizIndexItem`
 * `/biz/new`
-   * `BizForm`
+     * `BizForm`
 * `/biz/:bizId`
-   * `BizShow`
-   * `ReviewIndex`
-      * `ReviewIndexItem`
+     * `BizShow`
+     * `ReviewIndex`
+        * `ReviewIndexItem`
 * `/users/:userId`
-   * `Profile`
-   * `ReviewIndex`
-      * `ReviewIndexItem`
+     * `Profile`
+     * `ReviewIndex`
+        * `ReviewIndexItem`
 * `/reviews/:bizId`
-   * `ReviewForm`
+     * `ReviewForm`
