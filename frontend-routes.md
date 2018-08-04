@@ -27,5 +27,5 @@ Main components:
      * `Profile`
      * `ReviewIndex`
         * `ReviewIndexItem`
-* `/reviews/:bizId`
+* `/newreview/:bizId`
      * `ReviewForm`
