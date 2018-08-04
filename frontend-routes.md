@@ -15,10 +15,17 @@ Main components:
 * `/signup`
    * `SessionForm`
 * `/search`
-   * `BusinessIndex`
-      * `BusinessIndexItem`
-* `/business/new`
-   * `BusinessForm`
-* `/business/:businessId`
-   * `BusinessShow`
-* 
+   * `BizIndex`
+      * `BizIndexItem`
+* `/biz/new`
+   * `BizForm`
+* `/biz/:bizId`
+   * `BizShow`
+   * `ReviewIndex`
+      * `ReviewIndexItem`
+* `/users/:userId`
+   * `Profile`
+   * `ReviewIndex`
+      * `ReviewIndexItem`
+* `/reviews/:bizId`
+   * `ReviewForm`
