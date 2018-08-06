@@ -24,8 +24,8 @@
 |     `price`    |   string  |            not null            |
 |   `address`    |   string  |            not null            |
 |   `city`       |   string  |            not null            |
-|   `latitude`   |   string  |            not null            |
-|   `longitude`  |   string  |            not null            |
+|   `latitude`   |   float  |            not null            |
+|   `longitude`  |   float  |            not null            |
 | `phone_number` |  integer  |            not null            |
 |    `user_id`   |  integer  | not null, foreign key, indexed |
 |  `created_at`  |  datetime |            not null            |
