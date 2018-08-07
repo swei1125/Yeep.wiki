@@ -8,7 +8,7 @@ ___ is a Yelp clone that allows users to browse any businesses in any location. 
 * Display business's information
 * Display business's location by using the map
 * Display business's reviews from different users
-* Logged in user can update his/her own business info
+* Logged in user can update authorized business info
 ### 4. Search (2 days)
 * User can search business by business's name, category, and location
 * Display businesses filtered by search term
