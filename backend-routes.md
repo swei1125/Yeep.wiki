@@ -20,7 +20,7 @@
 
 ### `reviews`
 * `POST /api/biz/:biz_id/reviews` create new review for a business
-* `DELETE /api/biz/:biz_id/reviews/:review_id` delete a review
+* `DELETE /api/reviews/:review_id` delete a review
 
 ### `search`
 * `GET /api/search` - returns businesses filtered by location and search term.
