@@ -32,6 +32,7 @@
 |  `updated_at`  |  datetime |            not null            |
 * price `presence: inclusion: {in: ['$', '$$', '$$$', '$$$$', '$$$$$']}`
 * index on `name`
+* index on `user_id`
 * `user_id` references `users`
 
 ## **`tags`**
@@ -54,7 +55,7 @@
 |  `created_at` |  datetime |        not null       |
 |  `updated_at` |  datetime |        not null       |
 * index on `[biz_id, tag_id], unique: true`
-* index on `biz_id`
+* index on `tag_id`
 * `tag_id` references `tags`
 * `biz_id` references `businesses`
 
