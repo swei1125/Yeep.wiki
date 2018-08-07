@@ -27,21 +27,27 @@
           name: "Best Ramen",
           price: "$$",
           address: "123 street",
-          city: "San Francisco"
+          city: "San Francisco",
+          lat: 37.7673564,
+          lng: -122.3486735
         },
         2: {
           id: 2,
           name: "Best BBQ",
           price: "$$$",
           address: "213 street",
-          city: "San Francisco"
+          city: "San Francisco",
+          lat: 37.573564,
+          lng: -122.3386735
         },
         3: {
           id: 3,
           name: "Best Boba",
           price: "$",
           address: "321 street",
-          city: "San Francisco"
+          city: "San Francisco",
+          lat: 37.773534,
+          lng: -122.3486235
         }
       },
       reviews: {
