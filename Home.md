@@ -1,6 +1,6 @@
 Welcome to the myYelp wiki!
 
-# **MyYelp Design Documents**
+# **Yeep Design Documents**
 * [MVP List](https://github.com/swei1125/myYelp/wiki/MVP-list)
 * [Schema](https://github.com/swei1125/myYelp/wiki/schema)
 * [Sample State](https://github.com/swei1125/myYelp/wiki/sample-state)
