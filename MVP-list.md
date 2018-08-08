@@ -1,5 +1,5 @@
 # **MVP List**
-___ is a Yelp clone that allows users to browse any businesses in any location. Additionally, users can also view and write reviews for these businesses in which potential customers can get an idea of the business before they actually make a visit.
+Yeep is a Yelp clone that allows users to browse any businesses in any location. Additionally, users can also view and write reviews for these businesses in which potential customers can get an idea of the business before they actually make a visit.
 ### 1. Hosting on Heroku 
 ### 2. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out
