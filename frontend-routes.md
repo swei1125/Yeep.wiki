@@ -17,8 +17,6 @@ Main components:
 * `/search`
      * `BizIndex`
         * `BizIndexItem`
-* `/biz/new`
-     * `BizForm`
 * `/biz/:bizId`
      * `BizShow`
      * `ReviewIndex`
