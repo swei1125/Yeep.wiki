@@ -16,5 +16,4 @@ Yeep is a Yelp clone that allows users to browse any businesses in any location.
 * Logged in user can mark reviews funny, cool, useful (bonus)
 ### 6. Map (1 day)
 * Show the business location on the map
-* Update the business index by moving the map
 ### 7. Production README (0.5 days)
